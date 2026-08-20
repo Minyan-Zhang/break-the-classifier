@@ -1,0 +1,7 @@
+transform_type,trials,flip_rate_percent,mean_confidence_drop_pp,high_confidence_change_rate_percent,images_flipped,median_minimum_flip_severity
+occlusion,40,40.0,13.52,5.0,5,0.6
+blur,40,60.0,26.93,2.5,8,0.7
+rotation,40,37.5,10.3,5.0,6,0.8
+brightness,40,20.0,2.0,0.0,3,0.4
+contrast,40,27.5,2.18,0.0,4,0.5
+noise,40,40.0,8.48,0.0,4,0.3

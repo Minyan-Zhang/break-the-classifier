@@ -1,0 +1,59 @@
+{
+  "trials": 240,
+  "summary": [
+    {
+      "transform_type": "occlusion",
+      "trials": 40,
+      "flip_rate_percent": 40.0,
+      "mean_confidence_drop_pp": 13.52,
+      "high_confidence_change_rate_percent": 5.0,
+      "images_flipped": 5,
+      "median_minimum_flip_severity": 0.6
+    },
+    {
+      "transform_type": "blur",
+      "trials": 40,
+      "flip_rate_percent": 60.0,
+      "mean_confidence_drop_pp": 26.93,
+      "high_confidence_change_rate_percent": 2.5,
+      "images_flipped": 8,
+      "median_minimum_flip_severity": 0.7
+    },
+    {
+      "transform_type": "rotation",
+      "trials": 40,
+      "flip_rate_percent": 37.5,
+      "mean_confidence_drop_pp": 10.3,
+      "high_confidence_change_rate_percent": 5.0,
+      "images_flipped": 6,
+      "median_minimum_flip_severity": 0.8
+    },
+    {
+      "transform_type": "brightness",
+      "trials": 40,
+      "flip_rate_percent": 20.0,
+      "mean_confidence_drop_pp": 2.0,
+      "high_confidence_change_rate_percent": 0.0,
+      "images_flipped": 3,
+      "median_minimum_flip_severity": 0.4
+    },
+    {
+      "transform_type": "contrast",
+      "trials": 40,
+      "flip_rate_percent": 27.5,
+      "mean_confidence_drop_pp": 2.18,
+      "high_confidence_change_rate_percent": 0.0,
+      "images_flipped": 4,
+      "median_minimum_flip_severity": 0.5
+    },
+    {
+      "transform_type": "noise",
+      "trials": 40,
+      "flip_rate_percent": 40.0,
+      "mean_confidence_drop_pp": 8.48,
+      "high_confidence_change_rate_percent": 0.0,
+      "images_flipped": 4,
+      "median_minimum_flip_severity": 0.3
+    }
+  ]
+}

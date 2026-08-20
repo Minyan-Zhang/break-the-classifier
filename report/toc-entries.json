@@ -1,0 +1,342 @@
+[
+  {
+    "key": "front-contribution-and-originality-declaration",
+    "level": 1,
+    "label": "Contribution and Originality Declaration"
+  },
+  {
+    "key": "front-generative-ai-use-declaration",
+    "level": 1,
+    "label": "Generative AI Use Declaration"
+  },
+  {
+    "key": "front-abstract",
+    "level": 1,
+    "label": "Abstract"
+  },
+  {
+    "key": "h-1",
+    "level": 1,
+    "label": "1  Introduction"
+  },
+  {
+    "key": "h-1-1",
+    "level": 2,
+    "label": "1.1  Context and motivation"
+  },
+  {
+    "key": "h-1-2",
+    "level": 2,
+    "label": "1.2  Problem statement"
+  },
+  {
+    "key": "h-1-3",
+    "level": 2,
+    "label": "1.3  Aim and objectives"
+  },
+  {
+    "key": "h-1-4",
+    "level": 2,
+    "label": "1.4  Research questions"
+  },
+  {
+    "key": "h-1-5",
+    "level": 2,
+    "label": "1.5  Contributions"
+  },
+  {
+    "key": "h-1-6",
+    "level": 2,
+    "label": "1.6  Scope and terminology"
+  },
+  {
+    "key": "h-1-7",
+    "level": 2,
+    "label": "1.7  Dissertation structure"
+  },
+  {
+    "key": "h-2",
+    "level": 1,
+    "label": "2  Background and Related Work"
+  },
+  {
+    "key": "h-2-1",
+    "level": 2,
+    "label": "2.1  Image classification and softmax output"
+  },
+  {
+    "key": "h-2-2",
+    "level": 2,
+    "label": "2.2  Adversarial examples and common corruptions"
+  },
+  {
+    "key": "h-2-3",
+    "level": 2,
+    "label": "2.3  Occlusion as attack and explanation"
+  },
+  {
+    "key": "h-2-4",
+    "level": 2,
+    "label": "2.4  Visual explanation with Grad-CAM"
+  },
+  {
+    "key": "h-2-5",
+    "level": 2,
+    "label": "2.5  Interaction and educational framing"
+  },
+  {
+    "key": "h-2-6",
+    "level": 2,
+    "label": "2.6  Related systems and project gap"
+  },
+  {
+    "key": "h-3",
+    "level": 1,
+    "label": "3  Methodology and Requirements"
+  },
+  {
+    "key": "h-3-1",
+    "level": 2,
+    "label": "3.1  Iterative design-science approach"
+  },
+  {
+    "key": "h-3-2",
+    "level": 2,
+    "label": "3.2  Evidence sources and research integrity"
+  },
+  {
+    "key": "h-3-3",
+    "level": 2,
+    "label": "3.3  Target users and use context"
+  },
+  {
+    "key": "h-3-4",
+    "level": 2,
+    "label": "3.4  Functional requirements"
+  },
+  {
+    "key": "h-3-5",
+    "level": 2,
+    "label": "3.5  Non-functional and ethical requirements"
+  },
+  {
+    "key": "h-3-6",
+    "level": 2,
+    "label": "3.6  Requirement-specific evaluation questions"
+  },
+  {
+    "key": "h-3-7",
+    "level": 2,
+    "label": "3.7  Technical benchmark design"
+  },
+  {
+    "key": "h-3-8",
+    "level": 2,
+    "label": "3.8  Measures and analysis"
+  },
+  {
+    "key": "h-3-9",
+    "level": 2,
+    "label": "3.9  Validity and reproducibility strategy"
+  },
+  {
+    "key": "h-4",
+    "level": 1,
+    "label": "4  System Design and Implementation"
+  },
+  {
+    "key": "h-4-1",
+    "level": 2,
+    "label": "4.1  Design evolution"
+  },
+  {
+    "key": "h-4-2",
+    "level": 2,
+    "label": "4.2  Architecture"
+  },
+  {
+    "key": "h-4-3",
+    "level": 2,
+    "label": "4.3  Model and preprocessing"
+  },
+  {
+    "key": "h-4-4",
+    "level": 2,
+    "label": "4.4  Transformation implementation"
+  },
+  {
+    "key": "h-4-5",
+    "level": 2,
+    "label": "4.5  Interaction design"
+  },
+  {
+    "key": "h-4-6",
+    "level": 2,
+    "label": "4.6  Grad-CAM implementation"
+  },
+  {
+    "key": "h-4-7",
+    "level": 2,
+    "label": "4.7  Session records and feedback"
+  },
+  {
+    "key": "h-4-8",
+    "level": 2,
+    "label": "4.8  Privacy and ethics guard"
+  },
+  {
+    "key": "h-4-9",
+    "level": 2,
+    "label": "4.9  Responsive and accessible implementation"
+  },
+  {
+    "key": "h-4-10",
+    "level": 2,
+    "label": "4.10  Installation and execution"
+  },
+  {
+    "key": "h-5",
+    "level": 1,
+    "label": "5  Evaluation and Results"
+  },
+  {
+    "key": "h-5-1",
+    "level": 2,
+    "label": "5.1  Evaluation overview"
+  },
+  {
+    "key": "h-5-2",
+    "level": 2,
+    "label": "5.2  Clean baseline behaviour"
+  },
+  {
+    "key": "h-5-3",
+    "level": 2,
+    "label": "5.3  Overall transformation sensitivity"
+  },
+  {
+    "key": "h-5-4",
+    "level": 2,
+    "label": "5.4  Severity trajectories"
+  },
+  {
+    "key": "h-5-5",
+    "level": 2,
+    "label": "5.5  Variation between images"
+  },
+  {
+    "key": "h-5-6",
+    "level": 2,
+    "label": "5.6  High-confidence changed predictions"
+  },
+  {
+    "key": "h-5-7",
+    "level": 2,
+    "label": "5.7  Automated and API verification"
+  },
+  {
+    "key": "h-5-8",
+    "level": 2,
+    "label": "5.8  Browser and responsive verification"
+  },
+  {
+    "key": "h-5-9",
+    "level": 2,
+    "label": "5.9  Requirements satisfaction"
+  },
+  {
+    "key": "h-6",
+    "level": 1,
+    "label": "6  Discussion"
+  },
+  {
+    "key": "h-6-1",
+    "level": 2,
+    "label": "6.1  RQ1: transformation and severity effects"
+  },
+  {
+    "key": "h-6-2",
+    "level": 2,
+    "label": "6.2  RQ2: low-severity and high-confidence changes"
+  },
+  {
+    "key": "h-6-3",
+    "level": 2,
+    "label": "6.3  RQ3: system feasibility and requirement satisfaction"
+  },
+  {
+    "key": "h-6-4",
+    "level": 2,
+    "label": "6.4  Educational implications"
+  },
+  {
+    "key": "h-6-5",
+    "level": 2,
+    "label": "6.5  Comparison with adversarial and explanation literature"
+  },
+  {
+    "key": "h-6-6",
+    "level": 2,
+    "label": "6.6  Threats to validity"
+  },
+  {
+    "key": "h-6-7",
+    "level": 2,
+    "label": "6.7  Ethical and professional reflection"
+  },
+  {
+    "key": "h-7",
+    "level": 1,
+    "label": "7  Conclusion and Future Work"
+  },
+  {
+    "key": "h-7-1",
+    "level": 2,
+    "label": "7.1  Conclusion"
+  },
+  {
+    "key": "h-7-2",
+    "level": 2,
+    "label": "7.2  Future work"
+  },
+  {
+    "key": "front-references",
+    "level": 1,
+    "label": "References"
+  },
+  {
+    "key": "front-appendix-a-requirements-traceability",
+    "level": 1,
+    "label": "Appendix A: Requirements Traceability"
+  },
+  {
+    "key": "front-appendix-b-data-and-transformation-specification",
+    "level": 1,
+    "label": "Appendix B: Data and Transformation Specification"
+  },
+  {
+    "key": "front-appendix-c-evaluation-instruments",
+    "level": 1,
+    "label": "Appendix C: Evaluation Instruments"
+  },
+  {
+    "key": "front-appendix-d-verification-cases",
+    "level": 1,
+    "label": "Appendix D: Verification Cases"
+  },
+  {
+    "key": "front-appendix-e-proposed-participant-study-not-approved",
+    "level": 1,
+    "label": "Appendix E: Proposed Participant Study (Not Approved)"
+  },
+  {
+    "key": "front-appendix-f-ai-and-third-party-disclosure",
+    "level": 1,
+    "label": "Appendix F: AI and Third-Party Disclosure"
+  },
+  {
+    "key": "front-appendix-g-progress-and-reproduction",
+    "level": 1,
+    "label": "Appendix G: Progress and Reproduction"
+  }
+]

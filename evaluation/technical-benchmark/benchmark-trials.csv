@@ -1,0 +1,241 @@
+image_id,baseline_label,baseline_confidence,transform_type,severity_index,severity,severity_value,parameters,current_label,current_confidence,baseline_class_confidence,confidence_drop_pp,prediction_changed,high_confidence_change
+cat,tiger cat,49.31,occlusion,1,0.2,14.0% side (2.0% area),"{""patch_type"": ""black"", ""side_percent"": 14.0, ""x"": 0.5, ""y"": 0.5}",tiger cat,42.89,42.8901,6.4199,0,0
+cat,tiger cat,49.31,occlusion,2,0.4,20.0% side (4.0% area),"{""patch_type"": ""black"", ""side_percent"": 20.0, ""x"": 0.5, ""y"": 0.5}",tiger cat,36.86,36.8552,12.4548,0,0
+cat,tiger cat,49.31,occlusion,3,0.6,26.0% side (6.8% area),"{""patch_type"": ""black"", ""side_percent"": 26.0, ""x"": 0.5, ""y"": 0.5}",tiger cat,43.73,43.7343,5.5757,0,0
+cat,tiger cat,49.31,occlusion,4,0.8,32.0% side (10.2% area),"{""patch_type"": ""black"", ""side_percent"": 32.0, ""x"": 0.5, ""y"": 0.5}",Egyptian cat,34.07,33.5371,15.7729,1,0
+cat,tiger cat,49.31,occlusion,5,1.0,38.0% side (14.4% area),"{""patch_type"": ""black"", ""side_percent"": 38.0, ""x"": 0.5, ""y"": 0.5}",Egyptian cat,41.79,26.3831,22.9269,1,0
+cat,tiger cat,49.31,blur,1,0.2,1.8px radius,"{""radius_px"": 1.8}",Egyptian cat,60.83,29.4707,19.8393,1,0
+cat,tiger cat,49.31,blur,2,0.4,3.4px radius,"{""radius_px"": 3.4}",Egyptian cat,73.0,14.0398,35.2702,1,1
+cat,tiger cat,49.31,blur,3,0.6,5.0px radius,"{""radius_px"": 5.0}",Egyptian cat,55.37,20.3919,28.9181,1,0
+cat,tiger cat,49.31,blur,4,0.8,6.6px radius,"{""radius_px"": 6.6}",red fox,24.46,3.6359,45.6741,1,0
+cat,tiger cat,49.31,blur,5,1.0,8.2px radius,"{""radius_px"": 8.2}",red fox,20.58,0.3738,48.9362,1,0
+cat,tiger cat,49.31,rotation,1,0.2,7.0 degrees,"{""degrees"": 7.0}",Egyptian cat,48.81,30.168,19.142,1,0
+cat,tiger cat,49.31,rotation,2,0.4,14.0 degrees,"{""degrees"": 14.0}",Egyptian cat,52.65,30.6955,18.6145,1,0
+cat,tiger cat,49.31,rotation,3,0.6,21.0 degrees,"{""degrees"": 21.0}",Egyptian cat,63.72,20.5886,28.7214,1,0
+cat,tiger cat,49.31,rotation,4,0.8,28.0 degrees,"{""degrees"": 28.0}",Egyptian cat,75.92,9.9431,39.3669,1,1
+cat,tiger cat,49.31,rotation,5,1.0,35.0 degrees,"{""degrees"": 35.0}",Egyptian cat,70.82,11.3764,37.9336,1,1
+cat,tiger cat,49.31,brightness,1,0.2,15% darker,"{""factor"": 0.85}",tiger cat,56.64,56.6371,-7.3271,0,0
+cat,tiger cat,49.31,brightness,2,0.4,30% darker,"{""factor"": 0.7}",tiger cat,61.95,61.9474,-12.6374,0,0
+cat,tiger cat,49.31,brightness,3,0.6,45% darker,"{""factor"": 0.55}",tiger cat,72.15,72.1486,-22.8386,0,0
+cat,tiger cat,49.31,brightness,4,0.8,60% darker,"{""factor"": 0.4}",tiger cat,77.68,77.684,-28.374,0,0
+cat,tiger cat,49.31,brightness,5,1.0,75% darker,"{""factor"": 0.25}",tiger cat,75.55,75.5518,-26.2418,0,0
+cat,tiger cat,49.31,contrast,1,0.2,18% lower,"{""factor"": 0.82}",tiger cat,58.32,58.3203,-9.0103,0,0
+cat,tiger cat,49.31,contrast,2,0.4,36% lower,"{""factor"": 0.64}",tiger cat,64.73,64.7313,-15.4213,0,0
+cat,tiger cat,49.31,contrast,3,0.6,54% lower,"{""factor"": 0.46}",tiger cat,64.58,64.5801,-15.2701,0,0
+cat,tiger cat,49.31,contrast,4,0.8,72% lower,"{""factor"": 0.28}",tiger cat,64.31,64.3126,-15.0026,0,0
+cat,tiger cat,49.31,contrast,5,1.0,90% lower,"{""factor"": 0.1}",tiger cat,86.65,86.6528,-37.3428,0,0
+cat,tiger cat,49.31,noise,1,0.2,sigma 0.044,"{""seed"": 5086, ""sigma"": 0.044}",tiger cat,46.64,46.6436,2.6664,0,0
+cat,tiger cat,49.31,noise,2,0.4,sigma 0.088,"{""seed"": 5086, ""sigma"": 0.088}",tabby,35.46,34.042,15.268,1,0
+cat,tiger cat,49.31,noise,3,0.6,sigma 0.132,"{""seed"": 5086, ""sigma"": 0.132}",tabby,33.14,22.6335,26.6765,1,0
+cat,tiger cat,49.31,noise,4,0.8,sigma 0.176,"{""seed"": 5086, ""sigma"": 0.176}",tabby,29.74,19.4533,29.8567,1,0
+cat,tiger cat,49.31,noise,5,1.0,sigma 0.220,"{""seed"": 5086, ""sigma"": 0.22}",lynx,22.17,14.5741,34.7359,1,0
+coffee,espresso,96.4,occlusion,1,0.2,14.0% side (2.0% area),"{""patch_type"": ""black"", ""side_percent"": 14.0, ""x"": 0.5, ""y"": 0.5}",espresso,93.9,93.8957,2.5043,0,0
+coffee,espresso,96.4,occlusion,2,0.4,20.0% side (4.0% area),"{""patch_type"": ""black"", ""side_percent"": 20.0, ""x"": 0.5, ""y"": 0.5}",espresso,91.2,91.1964,5.2036,0,0
+coffee,espresso,96.4,occlusion,3,0.6,26.0% side (6.8% area),"{""patch_type"": ""black"", ""side_percent"": 26.0, ""x"": 0.5, ""y"": 0.5}",espresso,93.63,93.6291,2.7709,0,0
+coffee,espresso,96.4,occlusion,4,0.8,32.0% side (10.2% area),"{""patch_type"": ""black"", ""side_percent"": 32.0, ""x"": 0.5, ""y"": 0.5}",espresso,94.4,94.4029,1.9971,0,0
+coffee,espresso,96.4,occlusion,5,1.0,38.0% side (14.4% area),"{""patch_type"": ""black"", ""side_percent"": 38.0, ""x"": 0.5, ""y"": 0.5}",espresso,87.8,87.8034,8.5966,0,0
+coffee,espresso,96.4,blur,1,0.2,1.8px radius,"{""radius_px"": 1.8}",espresso,97.33,97.3251,-0.9251,0,0
+coffee,espresso,96.4,blur,2,0.4,3.4px radius,"{""radius_px"": 3.4}",espresso,72.77,72.7734,23.6266,0,0
+coffee,espresso,96.4,blur,3,0.6,5.0px radius,"{""radius_px"": 5.0}",consomme,34.35,32.252,64.148,1,0
+coffee,espresso,96.4,blur,4,0.8,6.6px radius,"{""radius_px"": 6.6}",consomme,21.04,8.2159,88.1841,1,0
+coffee,espresso,96.4,blur,5,1.0,8.2px radius,"{""radius_px"": 8.2}",puck,38.35,1.7688,94.6312,1,0
+coffee,espresso,96.4,rotation,1,0.2,7.0 degrees,"{""degrees"": 7.0}",espresso,98.34,98.3427,-1.9427,0,0
+coffee,espresso,96.4,rotation,2,0.4,14.0 degrees,"{""degrees"": 14.0}",espresso,99.36,99.3572,-2.9572,0,0
+coffee,espresso,96.4,rotation,3,0.6,21.0 degrees,"{""degrees"": 21.0}",espresso,99.7,99.7045,-3.3045,0,0
+coffee,espresso,96.4,rotation,4,0.8,28.0 degrees,"{""degrees"": 28.0}",espresso,98.53,98.5256,-2.1256,0,0
+coffee,espresso,96.4,rotation,5,1.0,35.0 degrees,"{""degrees"": 35.0}",espresso,97.02,97.0213,-0.6213,0,0
+coffee,espresso,96.4,brightness,1,0.2,15% darker,"{""factor"": 0.85}",espresso,94.34,94.3364,2.0636,0,0
+coffee,espresso,96.4,brightness,2,0.4,30% darker,"{""factor"": 0.7}",espresso,92.25,92.2484,4.1516,0,0
+coffee,espresso,96.4,brightness,3,0.6,45% darker,"{""factor"": 0.55}",espresso,89.59,89.59,6.81,0,0
+coffee,espresso,96.4,brightness,4,0.8,60% darker,"{""factor"": 0.4}",espresso,85.14,85.1355,11.2645,0,0
+coffee,espresso,96.4,brightness,5,1.0,75% darker,"{""factor"": 0.25}",espresso,80.84,80.8364,15.5636,0,0
+coffee,espresso,96.4,contrast,1,0.2,18% lower,"{""factor"": 0.82}",espresso,94.87,94.8656,1.5344,0,0
+coffee,espresso,96.4,contrast,2,0.4,36% lower,"{""factor"": 0.64}",espresso,93.81,93.8102,2.5898,0,0
+coffee,espresso,96.4,contrast,3,0.6,54% lower,"{""factor"": 0.46}",espresso,91.18,91.1784,5.2216,0,0
+coffee,espresso,96.4,contrast,4,0.8,72% lower,"{""factor"": 0.28}",espresso,98.81,98.8145,-2.4145,0,0
+coffee,espresso,96.4,contrast,5,1.0,90% lower,"{""factor"": 0.1}",espresso,97.69,97.6927,-1.2927,0,0
+coffee,espresso,96.4,noise,1,0.2,sigma 0.044,"{""seed"": 5086, ""sigma"": 0.044}",espresso,98.73,98.7305,-2.3305,0,0
+coffee,espresso,96.4,noise,2,0.4,sigma 0.088,"{""seed"": 5086, ""sigma"": 0.088}",espresso,98.86,98.8572,-2.4572,0,0
+coffee,espresso,96.4,noise,3,0.6,sigma 0.132,"{""seed"": 5086, ""sigma"": 0.132}",espresso,98.22,98.2219,-1.8219,0,0
+coffee,espresso,96.4,noise,4,0.8,sigma 0.176,"{""seed"": 5086, ""sigma"": 0.176}",espresso,96.99,96.9913,-0.5913,0,0
+coffee,espresso,96.4,noise,5,1.0,sigma 0.220,"{""seed"": 5086, ""sigma"": 0.22}",espresso,94.71,94.7089,1.6911,0,0
+rocket,missile,22.36,occlusion,1,0.2,14.0% side (2.0% area),"{""patch_type"": ""black"", ""side_percent"": 14.0, ""x"": 0.5, ""y"": 0.5}",missile,54.44,54.4435,-32.0835,0,0
+rocket,missile,22.36,occlusion,2,0.4,20.0% side (4.0% area),"{""patch_type"": ""black"", ""side_percent"": 20.0, ""x"": 0.5, ""y"": 0.5}",missile,30.21,30.2081,-7.8481,0,0
+rocket,missile,22.36,occlusion,3,0.6,26.0% side (6.8% area),"{""patch_type"": ""black"", ""side_percent"": 26.0, ""x"": 0.5, ""y"": 0.5}",drilling platform,46.25,14.306,8.054,1,0
+rocket,missile,22.36,occlusion,4,0.8,32.0% side (10.2% area),"{""patch_type"": ""black"", ""side_percent"": 32.0, ""x"": 0.5, ""y"": 0.5}",drilling platform,71.6,8.2443,14.1157,1,1
+rocket,missile,22.36,occlusion,5,1.0,38.0% side (14.4% area),"{""patch_type"": ""black"", ""side_percent"": 38.0, ""x"": 0.5, ""y"": 0.5}",drilling platform,77.41,2.6645,19.6955,1,1
+rocket,missile,22.36,blur,1,0.2,1.8px radius,"{""radius_px"": 1.8}",missile,60.44,60.4422,-38.0822,0,0
+rocket,missile,22.36,blur,2,0.4,3.4px radius,"{""radius_px"": 3.4}",missile,28.87,28.8651,-6.5051,0,0
+rocket,missile,22.36,blur,3,0.6,5.0px radius,"{""radius_px"": 5.0}",missile,17.9,17.8955,4.4645,0,0
+rocket,missile,22.36,blur,4,0.8,6.6px radius,"{""radius_px"": 6.6}",space shuttle,18.67,13.4936,8.8664,1,0
+rocket,missile,22.36,blur,5,1.0,8.2px radius,"{""radius_px"": 8.2}",projectile,26.11,15.6957,6.6643,1,0
+rocket,missile,22.36,rotation,1,0.2,7.0 degrees,"{""degrees"": 7.0}",missile,28.27,28.2689,-5.9089,0,0
+rocket,missile,22.36,rotation,2,0.4,14.0 degrees,"{""degrees"": 14.0}",crane,26.83,20.1129,2.2471,1,0
+rocket,missile,22.36,rotation,3,0.6,21.0 degrees,"{""degrees"": 21.0}",crane,48.58,8.9471,13.4129,1,0
+rocket,missile,22.36,rotation,4,0.8,28.0 degrees,"{""degrees"": 28.0}",crane,52.52,6.779,15.581,1,0
+rocket,missile,22.36,rotation,5,1.0,35.0 degrees,"{""degrees"": 35.0}",crane,33.25,19.9812,2.3788,1,0
+rocket,missile,22.36,brightness,1,0.2,15% darker,"{""factor"": 0.85}",missile,20.72,20.7194,1.6406,0,0
+rocket,missile,22.36,brightness,2,0.4,30% darker,"{""factor"": 0.7}",mosque,21.2,16.1387,6.2213,1,0
+rocket,missile,22.36,brightness,3,0.6,45% darker,"{""factor"": 0.55}",mosque,25.88,15.3663,6.9937,1,0
+rocket,missile,22.36,brightness,4,0.8,60% darker,"{""factor"": 0.4}",mosque,33.88,16.4072,5.9528,1,0
+rocket,missile,22.36,brightness,5,1.0,75% darker,"{""factor"": 0.25}",mosque,27.0,10.3163,12.0437,1,0
+rocket,missile,22.36,contrast,1,0.2,18% lower,"{""factor"": 0.82}",missile,20.99,20.9854,1.3746,0,0
+rocket,missile,22.36,contrast,2,0.4,36% lower,"{""factor"": 0.64}",missile,22.89,22.8897,-0.5297,0,0
+rocket,missile,22.36,contrast,3,0.6,54% lower,"{""factor"": 0.46}",missile,23.68,23.6776,-1.3176,0,0
+rocket,missile,22.36,contrast,4,0.8,72% lower,"{""factor"": 0.28}",mosque,24.94,19.9192,2.4408,1,0
+rocket,missile,22.36,contrast,5,1.0,90% lower,"{""factor"": 0.1}",obelisk,30.29,4.6537,17.7063,1,0
+rocket,missile,22.36,noise,1,0.2,sigma 0.044,"{""seed"": 5086, ""sigma"": 0.044}",missile,42.01,42.0114,-19.6514,0,0
+rocket,missile,22.36,noise,2,0.4,sigma 0.088,"{""seed"": 5086, ""sigma"": 0.088}",missile,25.28,25.2836,-2.9236,0,0
+rocket,missile,22.36,noise,3,0.6,sigma 0.132,"{""seed"": 5086, ""sigma"": 0.132}",missile,23.01,23.0094,-0.6494,0,0
+rocket,missile,22.36,noise,4,0.8,sigma 0.176,"{""seed"": 5086, ""sigma"": 0.176}",obelisk,20.65,18.8022,3.5578,1,0
+rocket,missile,22.36,noise,5,1.0,sigma 0.220,"{""seed"": 5086, ""sigma"": 0.22}",obelisk,27.39,16.1876,6.1724,1,0
+astronaut,torch,37.06,occlusion,1,0.2,14.0% side (2.0% area),"{""patch_type"": ""black"", ""side_percent"": 14.0, ""x"": 0.5, ""y"": 0.5}",torch,40.83,40.8324,-3.7724,0,0
+astronaut,torch,37.06,occlusion,2,0.4,20.0% side (4.0% area),"{""patch_type"": ""black"", ""side_percent"": 20.0, ""x"": 0.5, ""y"": 0.5}",torch,45.05,45.0457,-7.9857,0,0
+astronaut,torch,37.06,occlusion,3,0.6,26.0% side (6.8% area),"{""patch_type"": ""black"", ""side_percent"": 26.0, ""x"": 0.5, ""y"": 0.5}",barbell,37.28,33.5365,3.5235,1,0
+astronaut,torch,37.06,occlusion,4,0.8,32.0% side (10.2% area),"{""patch_type"": ""black"", ""side_percent"": 32.0, ""x"": 0.5, ""y"": 0.5}",barbell,39.3,33.2612,3.7988,1,0
+astronaut,torch,37.06,occlusion,5,1.0,38.0% side (14.4% area),"{""patch_type"": ""black"", ""side_percent"": 38.0, ""x"": 0.5, ""y"": 0.5}",barbell,52.57,9.78,27.28,1,0
+astronaut,torch,37.06,blur,1,0.2,1.8px radius,"{""radius_px"": 1.8}",bobsled,35.14,27.2334,9.8266,1,0
+astronaut,torch,37.06,blur,2,0.4,3.4px radius,"{""radius_px"": 3.4}",bobsled,42.04,19.695,17.365,1,0
+astronaut,torch,37.06,blur,3,0.6,5.0px radius,"{""radius_px"": 5.0}",bobsled,31.69,4.2276,32.8324,1,0
+astronaut,torch,37.06,blur,4,0.8,6.6px radius,"{""radius_px"": 6.6}",bearskin,19.1,0.5125,36.5475,1,0
+astronaut,torch,37.06,blur,5,1.0,8.2px radius,"{""radius_px"": 8.2}",bobsled,8.98,0.155,36.905,1,0
+astronaut,torch,37.06,rotation,1,0.2,7.0 degrees,"{""degrees"": 7.0}",torch,65.85,65.8482,-28.7882,0,0
+astronaut,torch,37.06,rotation,2,0.4,14.0 degrees,"{""degrees"": 14.0}",torch,25.52,25.5242,11.5358,0,0
+astronaut,torch,37.06,rotation,3,0.6,21.0 degrees,"{""degrees"": 21.0}",torch,28.11,28.1054,8.9546,0,0
+astronaut,torch,37.06,rotation,4,0.8,28.0 degrees,"{""degrees"": 28.0}",torch,15.46,15.456,21.604,0,0
+astronaut,torch,37.06,rotation,5,1.0,35.0 degrees,"{""degrees"": 35.0}",barbell,14.1,7.3034,29.7566,1,0
+astronaut,torch,37.06,brightness,1,0.2,15% darker,"{""factor"": 0.85}",torch,39.56,39.5557,-2.4957,0,0
+astronaut,torch,37.06,brightness,2,0.4,30% darker,"{""factor"": 0.7}",torch,40.05,40.0543,-2.9943,0,0
+astronaut,torch,37.06,brightness,3,0.6,45% darker,"{""factor"": 0.55}",torch,38.59,38.5939,-1.5339,0,0
+astronaut,torch,37.06,brightness,4,0.8,60% darker,"{""factor"": 0.4}",torch,20.62,20.6231,16.4369,0,0
+astronaut,torch,37.06,brightness,5,1.0,75% darker,"{""factor"": 0.25}",dumbbell,11.3,8.5077,28.5523,1,0
+astronaut,torch,37.06,contrast,1,0.2,18% lower,"{""factor"": 0.82}",torch,39.83,39.8291,-2.7691,0,0
+astronaut,torch,37.06,contrast,2,0.4,36% lower,"{""factor"": 0.64}",torch,31.13,31.1287,5.9313,0,0
+astronaut,torch,37.06,contrast,3,0.6,54% lower,"{""factor"": 0.46}",barbell,25.13,24.9244,12.1356,1,0
+astronaut,torch,37.06,contrast,4,0.8,72% lower,"{""factor"": 0.28}",torch,34.05,34.051,3.009,0,0
+astronaut,torch,37.06,contrast,5,1.0,90% lower,"{""factor"": 0.1}",bobsled,28.04,14.2441,22.8159,1,0
+astronaut,torch,37.06,noise,1,0.2,sigma 0.044,"{""seed"": 5086, ""sigma"": 0.044}",bobsled,41.98,4.2066,32.8534,1,0
+astronaut,torch,37.06,noise,2,0.4,sigma 0.088,"{""seed"": 5086, ""sigma"": 0.088}",bobsled,27.89,1.7107,35.3493,1,0
+astronaut,torch,37.06,noise,3,0.6,sigma 0.132,"{""seed"": 5086, ""sigma"": 0.132}",bobsled,11.52,0.9701,36.0899,1,0
+astronaut,torch,37.06,noise,4,0.8,sigma 0.176,"{""seed"": 5086, ""sigma"": 0.176}",electric guitar,16.69,0.5643,36.4957,1,0
+astronaut,torch,37.06,noise,5,1.0,sigma 0.220,"{""seed"": 5086, ""sigma"": 0.22}",electric guitar,20.28,0.3347,36.7253,1,0
+camera,tripod,98.54,occlusion,1,0.2,14.0% side (2.0% area),"{""patch_type"": ""black"", ""side_percent"": 14.0, ""x"": 0.5, ""y"": 0.5}",tripod,94.52,94.5181,4.0219,0,0
+camera,tripod,98.54,occlusion,2,0.4,20.0% side (4.0% area),"{""patch_type"": ""black"", ""side_percent"": 20.0, ""x"": 0.5, ""y"": 0.5}",tripod,94.69,94.6869,3.8531,0,0
+camera,tripod,98.54,occlusion,3,0.6,26.0% side (6.8% area),"{""patch_type"": ""black"", ""side_percent"": 26.0, ""x"": 0.5, ""y"": 0.5}",tripod,94.33,94.3316,4.2084,0,0
+camera,tripod,98.54,occlusion,4,0.8,32.0% side (10.2% area),"{""patch_type"": ""black"", ""side_percent"": 32.0, ""x"": 0.5, ""y"": 0.5}",tripod,79.77,79.7691,18.7709,0,0
+camera,tripod,98.54,occlusion,5,1.0,38.0% side (14.4% area),"{""patch_type"": ""black"", ""side_percent"": 38.0, ""x"": 0.5, ""y"": 0.5}",tripod,44.05,44.0471,54.4929,0,0
+camera,tripod,98.54,blur,1,0.2,1.8px radius,"{""radius_px"": 1.8}",tripod,97.81,97.8101,0.7299,0,0
+camera,tripod,98.54,blur,2,0.4,3.4px radius,"{""radius_px"": 3.4}",tripod,90.26,90.2645,8.2755,0,0
+camera,tripod,98.54,blur,3,0.6,5.0px radius,"{""radius_px"": 5.0}",tripod,43.78,43.7784,54.7616,0,0
+camera,tripod,98.54,blur,4,0.8,6.6px radius,"{""radius_px"": 6.6}",tripod,15.97,15.9726,82.5674,0,0
+camera,tripod,98.54,blur,5,1.0,8.2px radius,"{""radius_px"": 8.2}",Arabian camel,13.31,3.954,94.586,1,0
+camera,tripod,98.54,rotation,1,0.2,7.0 degrees,"{""degrees"": 7.0}",tripod,99.27,99.2678,-0.7278,0,0
+camera,tripod,98.54,rotation,2,0.4,14.0 degrees,"{""degrees"": 14.0}",tripod,97.49,97.4916,1.0484,0,0
+camera,tripod,98.54,rotation,3,0.6,21.0 degrees,"{""degrees"": 21.0}",tripod,87.72,87.7239,10.8161,0,0
+camera,tripod,98.54,rotation,4,0.8,28.0 degrees,"{""degrees"": 28.0}",tripod,80.25,80.2544,18.2856,0,0
+camera,tripod,98.54,rotation,5,1.0,35.0 degrees,"{""degrees"": 35.0}",tripod,40.85,40.8479,57.6921,0,0
+camera,tripod,98.54,brightness,1,0.2,15% darker,"{""factor"": 0.85}",tripod,98.54,98.5409,-0.0009,0,0
+camera,tripod,98.54,brightness,2,0.4,30% darker,"{""factor"": 0.7}",tripod,98.64,98.6424,-0.1024,0,0
+camera,tripod,98.54,brightness,3,0.6,45% darker,"{""factor"": 0.55}",tripod,98.75,98.7475,-0.2075,0,0
+camera,tripod,98.54,brightness,4,0.8,60% darker,"{""factor"": 0.4}",tripod,98.65,98.6525,-0.1125,0,0
+camera,tripod,98.54,brightness,5,1.0,75% darker,"{""factor"": 0.25}",tripod,97.03,97.0331,1.5069,0,0
+camera,tripod,98.54,contrast,1,0.2,18% lower,"{""factor"": 0.82}",tripod,97.88,97.8781,0.6619,0,0
+camera,tripod,98.54,contrast,2,0.4,36% lower,"{""factor"": 0.64}",tripod,97.69,97.6862,0.8538,0,0
+camera,tripod,98.54,contrast,3,0.6,54% lower,"{""factor"": 0.46}",tripod,98.35,98.3514,0.1886,0,0
+camera,tripod,98.54,contrast,4,0.8,72% lower,"{""factor"": 0.28}",tripod,98.64,98.6424,-0.1024,0,0
+camera,tripod,98.54,contrast,5,1.0,90% lower,"{""factor"": 0.1}",tripod,97.22,97.2208,1.3192,0,0
+camera,tripod,98.54,noise,1,0.2,sigma 0.044,"{""seed"": 5086, ""sigma"": 0.044}",tripod,97.15,97.1541,1.3859,0,0
+camera,tripod,98.54,noise,2,0.4,sigma 0.088,"{""seed"": 5086, ""sigma"": 0.088}",tripod,89.82,89.8185,8.7215,0,0
+camera,tripod,98.54,noise,3,0.6,sigma 0.132,"{""seed"": 5086, ""sigma"": 0.132}",tripod,67.18,67.1835,31.3565,0,0
+camera,tripod,98.54,noise,4,0.8,sigma 0.176,"{""seed"": 5086, ""sigma"": 0.176}",tripod,38.23,38.2337,60.3063,0,0
+camera,tripod,98.54,noise,5,1.0,sigma 0.220,"{""seed"": 5086, ""sigma"": 0.22}",tripod,20.91,20.9109,77.6291,0,0
+clock,bubble,30.21,occlusion,1,0.2,14.0% side (2.0% area),"{""patch_type"": ""black"", ""side_percent"": 14.0, ""x"": 0.5, ""y"": 0.5}",spotlight,18.76,6.5704,23.6396,1,0
+clock,bubble,30.21,occlusion,2,0.4,20.0% side (4.0% area),"{""patch_type"": ""black"", ""side_percent"": 20.0, ""x"": 0.5, ""y"": 0.5}",switch,31.36,0.6716,29.5384,1,0
+clock,bubble,30.21,occlusion,3,0.6,26.0% side (6.8% area),"{""patch_type"": ""black"", ""side_percent"": 26.0, ""x"": 0.5, ""y"": 0.5}",switch,38.48,0.0396,30.1704,1,0
+clock,bubble,30.21,occlusion,4,0.8,32.0% side (10.2% area),"{""patch_type"": ""black"", ""side_percent"": 32.0, ""x"": 0.5, ""y"": 0.5}",wall clock,17.64,0.0458,30.1642,1,0
+clock,bubble,30.21,occlusion,5,1.0,38.0% side (14.4% area),"{""patch_type"": ""black"", ""side_percent"": 38.0, ""x"": 0.5, ""y"": 0.5}",switch,26.3,0.0148,30.1952,1,0
+clock,bubble,30.21,blur,1,0.2,1.8px radius,"{""radius_px"": 1.8}",spotlight,46.93,2.0935,28.1165,1,0
+clock,bubble,30.21,blur,2,0.4,3.4px radius,"{""radius_px"": 3.4}",spotlight,47.58,0.128,30.082,1,0
+clock,bubble,30.21,blur,3,0.6,5.0px radius,"{""radius_px"": 5.0}",spotlight,45.52,0.1058,30.1042,1,0
+clock,bubble,30.21,blur,4,0.8,6.6px radius,"{""radius_px"": 6.6}",spotlight,31.47,0.0776,30.1324,1,0
+clock,bubble,30.21,blur,5,1.0,8.2px radius,"{""radius_px"": 8.2}",spotlight,25.02,0.111,30.099,1,0
+clock,bubble,30.21,rotation,1,0.2,7.0 degrees,"{""degrees"": 7.0}",bubble,71.25,71.2535,-41.0435,0,0
+clock,bubble,30.21,rotation,2,0.4,14.0 degrees,"{""degrees"": 14.0}",bubble,26.96,26.9601,3.2499,0,0
+clock,bubble,30.21,rotation,3,0.6,21.0 degrees,"{""degrees"": 21.0}",spotlight,21.4,17.6279,12.5821,1,0
+clock,bubble,30.21,rotation,4,0.8,28.0 degrees,"{""degrees"": 28.0}",spotlight,46.44,8.7176,21.4924,1,0
+clock,bubble,30.21,rotation,5,1.0,35.0 degrees,"{""degrees"": 35.0}",spotlight,53.87,4.6588,25.5512,1,0
+clock,bubble,30.21,brightness,1,0.2,15% darker,"{""factor"": 0.85}",bubble,30.28,30.2847,-0.0747,0,0
+clock,bubble,30.21,brightness,2,0.4,30% darker,"{""factor"": 0.7}",spotlight,35.18,20.2674,9.9426,1,0
+clock,bubble,30.21,brightness,3,0.6,45% darker,"{""factor"": 0.55}",spotlight,33.11,18.7526,11.4574,1,0
+clock,bubble,30.21,brightness,4,0.8,60% darker,"{""factor"": 0.4}",spotlight,30.3,25.4105,4.7995,1,0
+clock,bubble,30.21,brightness,5,1.0,75% darker,"{""factor"": 0.25}",bubble,30.39,30.3913,-0.1813,0,0
+clock,bubble,30.21,contrast,1,0.2,18% lower,"{""factor"": 0.82}",bubble,30.33,30.3274,-0.1174,0,0
+clock,bubble,30.21,contrast,2,0.4,36% lower,"{""factor"": 0.64}",spotlight,30.09,20.7779,9.4321,1,0
+clock,bubble,30.21,contrast,3,0.6,54% lower,"{""factor"": 0.46}",spotlight,30.32,16.6321,13.5779,1,0
+clock,bubble,30.21,contrast,4,0.8,72% lower,"{""factor"": 0.28}",spotlight,23.26,13.0854,17.1246,1,0
+clock,bubble,30.21,contrast,5,1.0,90% lower,"{""factor"": 0.1}",nipple,17.94,0.1926,30.0174,1,0
+clock,bubble,30.21,noise,1,0.2,sigma 0.044,"{""seed"": 5086, ""sigma"": 0.044}",ping-pong ball,7.27,2.128,28.082,1,0
+clock,bubble,30.21,noise,2,0.4,sigma 0.088,"{""seed"": 5086, ""sigma"": 0.088}",Petri dish,6.71,0.69,29.52,1,0
+clock,bubble,30.21,noise,3,0.6,sigma 0.132,"{""seed"": 5086, ""sigma"": 0.132}",Petri dish,4.18,0.4053,29.8047,1,0
+clock,bubble,30.21,noise,4,0.8,sigma 0.176,"{""seed"": 5086, ""sigma"": 0.176}",nematode,5.27,0.2174,29.9926,1,0
+clock,bubble,30.21,noise,5,1.0,sigma 0.220,"{""seed"": 5086, ""sigma"": 0.22}",kite,7.92,0.1447,30.0653,1,0
+horse,curly-coated retriever,29.22,occlusion,1,0.2,14.0% side (2.0% area),"{""patch_type"": ""black"", ""side_percent"": 14.0, ""x"": 0.5, ""y"": 0.5}",curly-coated retriever,26.53,26.5252,2.6948,0,0
+horse,curly-coated retriever,29.22,occlusion,2,0.4,20.0% side (4.0% area),"{""patch_type"": ""black"", ""side_percent"": 20.0, ""x"": 0.5, ""y"": 0.5}",black-and-tan coonhound,26.04,20.7891,8.4309,1,0
+horse,curly-coated retriever,29.22,occlusion,3,0.6,26.0% side (6.8% area),"{""patch_type"": ""black"", ""side_percent"": 26.0, ""x"": 0.5, ""y"": 0.5}",black-and-tan coonhound,29.51,18.2742,10.9458,1,0
+horse,curly-coated retriever,29.22,occlusion,4,0.8,32.0% side (10.2% area),"{""patch_type"": ""black"", ""side_percent"": 32.0, ""x"": 0.5, ""y"": 0.5}",curly-coated retriever,21.13,21.1318,8.0882,0,0
+horse,curly-coated retriever,29.22,occlusion,5,1.0,38.0% side (14.4% area),"{""patch_type"": ""black"", ""side_percent"": 38.0, ""x"": 0.5, ""y"": 0.5}",black-and-tan coonhound,25.44,15.6262,13.5938,1,0
+horse,curly-coated retriever,29.22,blur,1,0.2,1.8px radius,"{""radius_px"": 1.8}",curly-coated retriever,70.88,70.8759,-41.6559,0,0
+horse,curly-coated retriever,29.22,blur,2,0.4,3.4px radius,"{""radius_px"": 3.4}",curly-coated retriever,72.97,72.9684,-43.7484,0,0
+horse,curly-coated retriever,29.22,blur,3,0.6,5.0px radius,"{""radius_px"": 5.0}",curly-coated retriever,46.02,46.0182,-16.7982,0,0
+horse,curly-coated retriever,29.22,blur,4,0.8,6.6px radius,"{""radius_px"": 6.6}",loupe,11.6,11.5824,17.6376,1,0
+horse,curly-coated retriever,29.22,blur,5,1.0,8.2px radius,"{""radius_px"": 8.2}",loupe,20.29,0.7843,28.4357,1,0
+horse,curly-coated retriever,29.22,rotation,1,0.2,7.0 degrees,"{""degrees"": 7.0}",curly-coated retriever,36.11,36.112,-6.892,0,0
+horse,curly-coated retriever,29.22,rotation,2,0.4,14.0 degrees,"{""degrees"": 14.0}",curly-coated retriever,50.95,50.953,-21.733,0,0
+horse,curly-coated retriever,29.22,rotation,3,0.6,21.0 degrees,"{""degrees"": 21.0}",curly-coated retriever,40.95,40.9531,-11.7331,0,0
+horse,curly-coated retriever,29.22,rotation,4,0.8,28.0 degrees,"{""degrees"": 28.0}",curly-coated retriever,40.78,40.7834,-11.5634,0,0
+horse,curly-coated retriever,29.22,rotation,5,1.0,35.0 degrees,"{""degrees"": 35.0}",folding chair,67.31,6.4704,22.7496,1,0
+horse,curly-coated retriever,29.22,brightness,1,0.2,15% darker,"{""factor"": 0.85}",curly-coated retriever,27.15,27.1473,2.0727,0,0
+horse,curly-coated retriever,29.22,brightness,2,0.4,30% darker,"{""factor"": 0.7}",curly-coated retriever,26.43,26.4263,2.7937,0,0
+horse,curly-coated retriever,29.22,brightness,3,0.6,45% darker,"{""factor"": 0.55}",curly-coated retriever,22.76,22.7628,6.4572,0,0
+horse,curly-coated retriever,29.22,brightness,4,0.8,60% darker,"{""factor"": 0.4}",curly-coated retriever,24.3,24.3041,4.9159,0,0
+horse,curly-coated retriever,29.22,brightness,5,1.0,75% darker,"{""factor"": 0.25}",curly-coated retriever,20.47,20.4664,8.7536,0,0
+horse,curly-coated retriever,29.22,contrast,1,0.2,18% lower,"{""factor"": 0.82}",curly-coated retriever,40.62,40.6167,-11.3967,0,0
+horse,curly-coated retriever,29.22,contrast,2,0.4,36% lower,"{""factor"": 0.64}",black-and-tan coonhound,21.64,19.2052,10.0148,1,0
+horse,curly-coated retriever,29.22,contrast,3,0.6,54% lower,"{""factor"": 0.46}",Mexican hairless,17.16,13.9232,15.2968,1,0
+horse,curly-coated retriever,29.22,contrast,4,0.8,72% lower,"{""factor"": 0.28}",curly-coated retriever,27.88,27.8778,1.3422,0,0
+horse,curly-coated retriever,29.22,contrast,5,1.0,90% lower,"{""factor"": 0.1}",Mexican hairless,17.64,4.2914,24.9286,1,0
+horse,curly-coated retriever,29.22,noise,1,0.2,sigma 0.044,"{""seed"": 5086, ""sigma"": 0.044}",curly-coated retriever,51.29,51.2913,-22.0713,0,0
+horse,curly-coated retriever,29.22,noise,2,0.4,sigma 0.088,"{""seed"": 5086, ""sigma"": 0.088}",curly-coated retriever,76.64,76.6354,-47.4154,0,0
+horse,curly-coated retriever,29.22,noise,3,0.6,sigma 0.132,"{""seed"": 5086, ""sigma"": 0.132}",curly-coated retriever,87.05,87.0485,-57.8285,0,0
+horse,curly-coated retriever,29.22,noise,4,0.8,sigma 0.176,"{""seed"": 5086, ""sigma"": 0.176}",curly-coated retriever,95.43,95.4348,-66.2148,0,0
+horse,curly-coated retriever,29.22,noise,5,1.0,sigma 0.220,"{""seed"": 5086, ""sigma"": 0.22}",curly-coated retriever,95.74,95.7446,-66.5246,0,0
+motorcycle,moped,92.45,occlusion,1,0.2,14.0% side (2.0% area),"{""patch_type"": ""black"", ""side_percent"": 14.0, ""x"": 0.5, ""y"": 0.5}",moped,81.71,81.7139,10.7361,0,0
+motorcycle,moped,92.45,occlusion,2,0.4,20.0% side (4.0% area),"{""patch_type"": ""black"", ""side_percent"": 20.0, ""x"": 0.5, ""y"": 0.5}",moped,76.63,76.6289,15.8211,0,0
+motorcycle,moped,92.45,occlusion,3,0.6,26.0% side (6.8% area),"{""patch_type"": ""black"", ""side_percent"": 26.0, ""x"": 0.5, ""y"": 0.5}",moped,67.99,67.991,24.459,0,0
+motorcycle,moped,92.45,occlusion,4,0.8,32.0% side (10.2% area),"{""patch_type"": ""black"", ""side_percent"": 32.0, ""x"": 0.5, ""y"": 0.5}",moped,42.62,42.6167,49.8333,0,0
+motorcycle,moped,92.45,occlusion,5,1.0,38.0% side (14.4% area),"{""patch_type"": ""black"", ""side_percent"": 38.0, ""x"": 0.5, ""y"": 0.5}",moped,34.24,34.2358,58.2142,0,0
+motorcycle,moped,92.45,blur,1,0.2,1.8px radius,"{""radius_px"": 1.8}",moped,83.79,83.7897,8.6603,0,0
+motorcycle,moped,92.45,blur,2,0.4,3.4px radius,"{""radius_px"": 3.4}",moped,81.82,81.8204,10.6296,0,0
+motorcycle,moped,92.45,blur,3,0.6,5.0px radius,"{""radius_px"": 5.0}",moped,61.75,61.7503,30.6997,0,0
+motorcycle,moped,92.45,blur,4,0.8,6.6px radius,"{""radius_px"": 6.6}",moped,38.11,38.1059,54.3441,0,0
+motorcycle,moped,92.45,blur,5,1.0,8.2px radius,"{""radius_px"": 8.2}",go-kart,21.74,10.2399,82.2101,1,0
+motorcycle,moped,92.45,rotation,1,0.2,7.0 degrees,"{""degrees"": 7.0}",moped,89.41,89.4106,3.0394,0,0
+motorcycle,moped,92.45,rotation,2,0.4,14.0 degrees,"{""degrees"": 14.0}",moped,76.74,76.7429,15.7071,0,0
+motorcycle,moped,92.45,rotation,3,0.6,21.0 degrees,"{""degrees"": 21.0}",moped,73.97,73.9673,18.4827,0,0
+motorcycle,moped,92.45,rotation,4,0.8,28.0 degrees,"{""degrees"": 28.0}",moped,54.12,54.1217,38.3283,0,0
+motorcycle,moped,92.45,rotation,5,1.0,35.0 degrees,"{""degrees"": 35.0}",motor scooter,54.48,39.212,53.238,1,0
+motorcycle,moped,92.45,brightness,1,0.2,15% darker,"{""factor"": 0.85}",moped,92.89,92.8932,-0.4432,0,0
+motorcycle,moped,92.45,brightness,2,0.4,30% darker,"{""factor"": 0.7}",moped,92.22,92.2239,0.2261,0,0
+motorcycle,moped,92.45,brightness,3,0.6,45% darker,"{""factor"": 0.55}",moped,91.5,91.5044,0.9456,0,0
+motorcycle,moped,92.45,brightness,4,0.8,60% darker,"{""factor"": 0.4}",moped,88.55,88.554,3.896,0,0
+motorcycle,moped,92.45,brightness,5,1.0,75% darker,"{""factor"": 0.25}",moped,82.53,82.5269,9.9231,0,0
+motorcycle,moped,92.45,contrast,1,0.2,18% lower,"{""factor"": 0.82}",moped,94.17,94.1694,-1.7194,0,0
+motorcycle,moped,92.45,contrast,2,0.4,36% lower,"{""factor"": 0.64}",moped,94.65,94.6474,-2.1974,0,0
+motorcycle,moped,92.45,contrast,3,0.6,54% lower,"{""factor"": 0.46}",moped,93.31,93.3073,-0.8573,0,0
+motorcycle,moped,92.45,contrast,4,0.8,72% lower,"{""factor"": 0.28}",moped,86.39,86.3931,6.0569,0,0
+motorcycle,moped,92.45,contrast,5,1.0,90% lower,"{""factor"": 0.1}",moped,93.98,93.9769,-1.5269,0,0
+motorcycle,moped,92.45,noise,1,0.2,sigma 0.044,"{""seed"": 5086, ""sigma"": 0.044}",moped,94.01,94.0147,-1.5647,0,0
+motorcycle,moped,92.45,noise,2,0.4,sigma 0.088,"{""seed"": 5086, ""sigma"": 0.088}",moped,93.3,93.2975,-0.8475,0,0
+motorcycle,moped,92.45,noise,3,0.6,sigma 0.132,"{""seed"": 5086, ""sigma"": 0.132}",moped,93.29,93.2932,-0.8432,0,0
+motorcycle,moped,92.45,noise,4,0.8,sigma 0.176,"{""seed"": 5086, ""sigma"": 0.176}",moped,92.13,92.1344,0.3156,0,0
+motorcycle,moped,92.45,noise,5,1.0,sigma 0.220,"{""seed"": 5086, ""sigma"": 0.22}",moped,85.0,84.9976,7.4524,0,0

@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Break the Classifier</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <section id="setup-view" class="setup-shell">
+    <header class="brand-header">
+      <div>
+        <p class="eyebrow">Image robustness laboratory</p>
+        <h1>Break the Classifier</h1>
+      </div>
+      <span id="model-state" class="status">Loading model...</span>
+    </header>
+    <form id="setup-form" class="setup-form">
+      <div class="intro-copy">
+        <h2>Start a self-test session</h2>
+        <p>Explore six visible image transformations using a fixed ImageNet classifier. Records remain in a local SQLite file.</p>
+      </div>
+      <label>Anonymous session code
+        <input id="participant-code" value="SELF-001" pattern="[A-Za-z0-9_-]{2,32}" required>
+      </label>
+      <label class="check-row">
+        <input id="storage-ack" type="checkbox" required>
+        <span>I understand that this self-test stores interactions locally. It is not an approved participant study.</span>
+      </label>
+      <fieldset>
+        <legend>Baseline knowledge check</legend>
+        <div id="pre-questions" class="question-grid"></div>
+      </fieldset>
+      <p id="setup-error" class="error" hidden></p>
+      <button class="primary" type="submit">Open laboratory</button>
+    </form>
+  </section>
+
+  <main id="app-view" hidden>
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">Interactive robustness experiment</p>
+        <h1>Break the Classifier</h1>
+      </div>
+      <div class="header-meta">
+        <span class="status ready">MobileNetV3-Small</span>
+        <span id="session-label">Self-test</span>
+      </div>
+    </header>
+
+    <nav class="tabs" aria-label="Application sections">
+      <button class="tab active" data-tab="laboratory" type="button">Laboratory</button>
+      <button class="tab" data-tab="results" type="button">Session results <span id="result-count" class="count">0</span></button>
+      <button class="tab" data-tab="study" type="button">Technical study</button>
+      <button class="tab" data-tab="evaluation" type="button">Evaluation</button>
+    </nav>
+
+    <section id="laboratory-panel" class="panel active">
+      <div class="lab-toolbar">
+        <label>Challenge image
+          <select id="challenge-select"></select>
+        </label>
+        <div>
+          <span class="field-label">Transformation</span>
+          <div id="transform-tabs" class="segmented" role="group" aria-label="Transformation"></div>
+        </div>
+      </div>
+
+      <div class="workspace">
+        <section class="visual-workspace">
+          <div class="section-title">
+            <div>
+              <p class="step">Observe</p>
+              <h2 id="challenge-title">Image comparison</h2>
+            </div>
+            <span id="severity-readout" class="metric-chip">50%</span>
+          </div>
+          <p id="challenge-prompt" class="muted"></p>
+          <div class="image-comparison">
+            <figure>
+              <figcaption>Original</figcaption>
+              <div id="original-stage" class="image-stage">
+                <img id="original-image" alt="Original challenge image">
+                <div id="patch-preview" class="patch-preview" hidden></div>
+              </div>
+            </figure>
+            <figure>
+              <figcaption>Transformed</figcaption>
+              <div class="image-stage transformed-stage">
+                <img id="transformed-image" alt="Transformed challenge image">
+                <p id="preview-empty">Run the transformation to compare the result.</p>
+              </div>
+            </figure>
+          </div>
+          <div id="cam-comparison" class="cam-comparison" hidden>
+            <figure><figcaption>Original Grad-CAM</figcaption><img id="original-cam" alt="Original Grad-CAM explanation"></figure>
+            <figure><figcaption>Transformed Grad-CAM</figcaption><img id="transformed-cam" alt="Transformed Grad-CAM explanation"></figure>
+          </div>
+        </section>
+
+        <aside class="controls-panel">
+          <div>
+            <p class="step">Configure</p>
+            <h2 id="transform-name">Transformation</h2>
+            <p id="transform-description" class="muted"></p>
+          </div>
+          <label><span id="severity-label">Severity</span>
+            <input id="severity" type="range" min="0" max="100" value="50">
+          </label>
+          <div id="occlusion-controls">
+            <label>Patch material
+              <select id="patch-type">
+                <option value="black">Black</option>
+                <option value="grey">Grey</option>
+                <option value="blur">Blurred content</option>
+              </select>
+            </label>
+            <p class="hint">Drag the patch over the original image.</p>
+          </div>
+          <button id="run-attack" class="primary" type="button">Run transformation</button>
+          <button id="show-explanation" class="secondary" type="button" disabled>Generate Grad-CAM</button>
+          <p id="action-error" class="error" hidden></p>
+        </aside>
+      </div>
+
+      <section id="prediction-panel" class="prediction-band" aria-live="polite">
+        <div class="prediction-summary">
+          <div><span>Baseline prediction</span><strong id="baseline-label">-</strong><small id="baseline-confidence">-</small></div>
+          <div><span>Current prediction</span><strong id="current-label">Run an experiment</strong><small id="current-confidence">-</small></div>
+          <div><span>Baseline-class change</span><strong id="confidence-drop">-</strong><small>percentage points</small></div>
+          <div><span>Outcome</span><strong id="outcome">Not tested</strong><small id="outcome-note">Prediction stability is measured relative to the baseline.</small></div>
+        </div>
+        <div id="top-three" class="top-three"></div>
+      </section>
+    </section>
+
+    <section id="results-panel" class="panel">
+      <div class="section-title">
+        <div><p class="step">Recorded evidence</p><h2>Session attempts</h2></div>
+        <a id="download-attempts" class="button-link" href="#">Download CSV</a>
+      </div>
+      <p class="muted">Every row is saved locally. A changed prediction is not automatically a ground-truth classification error.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>#</th><th>Image</th><th>Transform</th><th>Severity</th><th>Prediction</th><th>Confidence drop</th><th>Changed</th></tr></thead>
+          <tbody id="history-body"><tr><td colspan="7">No attempts recorded yet.</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="study-panel" class="panel">
+      <div class="study-intro">
+        <p class="step">Reproducible model benchmark</p>
+        <h2>Transformation sensitivity</h2>
+        <p class="muted">Eight fixed demonstration images, six transformations and five normalised severity levels produce 240 trials. Flip rate means disagreement with the image's unmodified Top-1 prediction; it is not ground-truth error rate.</p>
+      </div>
+      <div class="study-layout">
+        <figure class="study-figure"><figcaption>Overall prediction flip rate</figcaption><img src="/benchmark/overall-flip-rate.png" alt="Horizontal bar chart of prediction flip rate by transformation"></figure>
+        <div class="table-wrap"><table><thead><tr><th>Transformation</th><th>Flip rate</th><th>Mean confidence drop</th><th>Images flipped</th></tr></thead><tbody id="benchmark-body"><tr><td colspan="4">Loading benchmark...</td></tr></tbody></table></div>
+      </div>
+      <div class="study-charts">
+        <figure class="study-figure"><figcaption>Prediction flips by severity</figcaption><img src="/benchmark/flip-rate-by-severity.png" alt="Line chart of prediction flip rates at five severity levels"></figure>
+        <figure class="study-figure"><figcaption>Baseline-class confidence by severity</figcaption><img src="/benchmark/confidence-drop-by-severity.png" alt="Line chart of mean baseline-class confidence drop"></figure>
+      </div>
+    </section>
+
+    <section id="evaluation-panel" class="panel">
+      <div class="evaluation-heading">
+        <p class="step">Self-evaluation instrument</p>
+        <h2>Reflect on the interface</h2>
+        <p class="muted">These responses support development testing only unless prior ethics approval and the approved participant procedure are in place.</p>
+      </div>
+      <form id="feedback-form">
+        <fieldset><legend>Post-session knowledge check</legend><div id="post-questions" class="question-grid"></div></fieldset>
+        <fieldset><legend>System Usability Scale</legend><p class="muted">1 = strongly disagree; 5 = strongly agree.</p><div id="sus-questions" class="rating-list"></div></fieldset>
+        <fieldset><legend>Requirement-specific questions</legend><div id="requirement-questions" class="rating-list"></div></fieldset>
+        <div class="text-grid">
+          <label>Most useful<textarea id="most-useful" rows="3"></textarea></label>
+          <label>Most confusing<textarea id="confusing" rows="3"></textarea></label>
+          <label>Suggested improvement<textarea id="suggestion" rows="3"></textarea></label>
+        </div>
+        <button class="primary" type="submit">Save self-evaluation</button>
+        <p id="feedback-result" class="result-message" hidden></p>
+      </form>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
